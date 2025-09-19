@@ -1,0 +1,5 @@
+{
+  "name": "Bangla Social Scheduler",
+  "description": "An AI-powered social media scheduler that generates posts and images in Bengali for a 7-day schedule based on user prompts.",
+  "requestFramePermissions": []
+}
